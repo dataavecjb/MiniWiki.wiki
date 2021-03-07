@@ -2,14 +2,18 @@ Welcome to the MiniWiki wiki!
 
 Using this miniwiki you can :
 
+## List All article
  ![image](https://user-images.githubusercontent.com/78531307/110258876-067b3000-7fa5-11eb-9749-2df6c897f720.png)
 
 
- ![Add new article](https://drive.google.com/file/d/19YFxygfh7AQ7fuL81kubSgH495yIrm5J/view?usp=sharing)
+##  Add new article
+![image](https://user-images.githubusercontent.com/78531307/110258965-7db0c400-7fa5-11eb-96ee-73063c5db7ae.png)
 
- ![Edit article](https://drive.google.com/file/d/1352gsCYZHhzBJfzBq1Y-mXJWDl3o6Tpb/view?usp=sharing)
- 
- ![Search article](https://drive.google.com/file/d/1t8w12ENkNa_0aeCO8QRUGtEEo6CcJPZl/view?usp=sharing)
 
+## Edit article
+![image](https://user-images.githubusercontent.com/78531307/110258990-aafd7200-7fa5-11eb-9085-91072f04d207.png)
+
+##  Search article
+![image](https://user-images.githubusercontent.com/78531307/110259026-d7b18980-7fa5-11eb-990b-a25a94312ce9.png)
 
 
