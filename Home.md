@@ -2,7 +2,7 @@ Welcome to the MiniWiki wiki!
 
 Using this miniwiki you can :
 
- ![List All articles](https://drive.google.com/file/d/1WbDNePjxmFMTdOxpyHGvhify15vaNMmR/view?usp=sharing)
+ [List All articles](https://drive.google.com/file/d/1WbDNePjxmFMTdOxpyHGvhify15vaNMmR/view?usp=sharing)
 
  ![Add new article](https://drive.google.com/file/d/19YFxygfh7AQ7fuL81kubSgH495yIrm5J/view?usp=sharing)
 
