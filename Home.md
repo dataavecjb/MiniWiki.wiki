@@ -1,6 +1,6 @@
-Welcome to the MiniWiki wiki!
+# Welcome to the MiniWiki!
 
-Using this miniwiki you can :
+### Using this miniwiki you can :
 
 ## List All article
  ![image](https://user-images.githubusercontent.com/78531307/110258876-067b3000-7fa5-11eb-9749-2df6c897f720.png)
